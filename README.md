@@ -1,3 +1,6 @@
+## 更新记录
+分支1
+
 # hello-git
 
 GitHub 与 Gitee 对比实验用的最简示例项目。
